@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "folder": "G:\\File_integrity_checker\\test_folder"
+  },
+  "files": {
+    "a.txt": "bd2428f0daff4de447afa8d19b5e6a5f9e558c2b478e3a2f49acfbd077cc580c",
+    "c.txt": "b0a3db0f20370b0ffdda471240c2a5fb8a18367d84f1585b962bbff8e1a7282b"
+  }
+}
